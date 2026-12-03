@@ -18,6 +18,7 @@ import { DUMMY_CURRENT_USER_ID } from '@/lib/dummyData';
  *              誰が消せるかを判断するのは呼び出し側。
  *   onToggleLike / onToggleBad … いいね・Bad を押したときの処理
  */
+
 export const PostRow = ({
   post,
   onClick,
